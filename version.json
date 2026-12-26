@@ -1,9 +1,9 @@
 {
-  "stable": "v1.3.5",
-  "stable_sha256": "66ac8d97187c62a9bbb2ce45962c2d296c409fe0bf7391946476ddfe3ef543ea",
-  "stable_size": 3790656,
-  "prerelease": "v1.3.5",
-  "prerelease_sha256": "66ac8d97187c62a9bbb2ce45962c2d296c409fe0bf7391946476ddfe3ef543ea",
-  "prerelease_size": 3790656,
+  "stable": "v1.3.6",
+  "stable_sha256": "f208f0c2836a440f60baf3d8caeac49b074549e86e62ccbe6957a99fbe0c337f",
+  "stable_size": 3799312,
+  "prerelease": "v1.3.6",
+  "prerelease_sha256": "f208f0c2836a440f60baf3d8caeac49b074549e86e62ccbe6957a99fbe0c337f",
+  "prerelease_size": 3799312,
   "url": "https://github.com/Ziopase/SpoolBalance-firmware/releases/latest"
 }
